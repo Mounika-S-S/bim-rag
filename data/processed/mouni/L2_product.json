@@ -361,5 +361,762 @@
             "numeric_value": 0.0,
             "source_document": "upload_L2_l2_1.pdf"
         }
+    },
+    {
+        "id": "L2_0",
+        "entity_type": "Product",
+        "layer": "L2",
+        "category": "ConstructionMaterial",
+        "properties": {
+            "TO IS": 456,
+            "source_document": "upload_L2_l2_1.pdf",
+            "page_number": 2
+        }
+    },
+    {
+        "id": "L2_1",
+        "entity_type": "Product",
+        "layer": "L2",
+        "category": "ConstructionMaterial",
+        "properties": {
+            "IS": 4564978,
+            "source_document": "upload_L2_l2_1.pdf",
+            "page_number": 4
+        }
+    },
+    {
+        "id": "L2_2",
+        "entity_type": "Product",
+        "layer": "L2",
+        "category": "ConstructionMaterial",
+        "properties": {
+            "carried out in": "depth studies in various areas of civil engineering and constr,uction practices.",
+            "the Chairmanship of Maj": "Gen Harkirat Singh, Retired Engineer-in-Chief, Army Headquarters",
+            "Commentary on Concrete Code ( IS": 456,
+            "Steel Code ( IS": 800,
+            "source_document": "upload_L2_l2_1.pdf",
+            "page_number": 6
+        }
+    },
+    {
+        "id": "L2_3",
+        "entity_type": "Product",
+        "layer": "L2",
+        "category": "ConstructionMaterial",
+        "properties": {
+            "Commentaries on Finalized Building Bye": "laws",
+            "a) Material Strength and Stress": "Strain Relationships;",
+            "source_document": "upload_L2_l2_1.pdf",
+            "page_number": 7
+        }
+    },
+    {
+        "id": "L2_4",
+        "entity_type": "Product",
+        "layer": "L2",
+        "category": "ConstructionMaterial",
+        "properties": {
+            "MAJ": "GEN HARKIRAT SINGH",
+            "source_document": "upload_L2_l2_1.pdf",
+            "page_number": 9
+        }
+    },
+    {
+        "id": "L2_5",
+        "entity_type": "Product",
+        "layer": "L2",
+        "category": "ConstructionMaterial",
+        "properties": {
+            "LIST OF TABLES M THE EXPLANATORY": "TEXT . . . . . . x",
+            "source_document": "upload_L2_l2_1.pdf",
+            "page_number": 10
+        }
+    },
+    {
+        "id": "L2_6",
+        "entity_type": "Product",
+        "layer": "L2",
+        "category": "ConstructionMaterial",
+        "properties": {
+            "FLEXURE": "Doubly Reinforced Section",
+            "source_document": "upload_L2_l2_1.pdf",
+            "page_number": 12
+        }
+    },
+    {
+        "id": "L2_7",
+        "entity_type": "Product",
+        "layer": "L2",
+        "category": "ConstructionMaterial",
+        "properties": {
+            "COMPRESSION WITH BENDING": "Rectangular Section -",
+            "COMPRESSION WlTH BENDlNG": "Circular Section",
+            "source_document": "upload_L2_l2_1.pdf",
+            "page_number": 13
+        }
+    },
+    {
+        "id": "L2_8",
+        "entity_type": "Product",
+        "layer": "L2",
+        "category": "ConstructionMaterial",
+        "properties": {
+            "TENSION WITH BENDING": "Rectangular Section - Reinforcement",
+            "source_document": "upload_L2_l2_1.pdf",
+            "page_number": 14
+        }
+    },
+    {
+        "id": "L2_9",
+        "entity_type": "Product",
+        "layer": "L2",
+        "category": "ConstructionMaterial",
+        "properties": {
+            "FLEXURE": "Moment of Resistance of Slabs, kN.m Per Metre Width",
+            "source_document": "upload_L2_l2_1.pdf",
+            "page_number": 15
+        },
+        "element_type_normalized": "slab"
+    },
+    {
+        "id": "L2_10",
+        "entity_type": "Product",
+        "layer": "L2",
+        "category": "ConstructionMaterial",
+        "properties": {
+            "FLEXURE": "Limiting Moment of Resistance Factor, Mo,u,&,# /a, for",
+            "Singly Reinforced T": "beams N/mm*",
+            "WORKING STRESS METHOD": "FLEXURE - Moment of",
+            "source_document": "upload_L2_l2_1.pdf",
+            "page_number": 16
+        },
+        "element_type_normalized": "beam"
+    },
+    {
+        "id": "L2_11",
+        "entity_type": "Product",
+        "layer": "L2",
+        "category": "ConstructionMaterial",
+        "properties": {
+            "WORKING STRESS DESIGN": "FLEXURE - Rchforccmcnt",
+            "WORKING STRJZSSM ETHOD": "SHEAR",
+            "WORKING STRESS METHOD": "DEVELOPMENT LENGTH",
+            "MOMENT OF INERTIA OF CRACKED SECTION": "Values of Ir/",
+            "source_document": "upload_L2_l2_1.pdf",
+            "page_number": 17
+        }
+    },
+    {
+        "id": "L2_12",
+        "entity_type": "Product",
+        "layer": "L2",
+        "category": "ConstructionMaterial",
+        "properties": {
+            "AC": "Area of compression steel",
+            "dimension in a rectangular": "= Fkxural stiffness of column",
+            "Di LI Thickness of flange in a T": "beam = Length of column or span of",
+            "bending about yy": "axis",
+            "axis (xx": "axis) M Limiting moment of resistance of",
+            "minor axis (yy": "axis)",
+            "strength of concrete xx": "axis",
+            "source_document": "upload_L2_l2_1.pdf",
+            "page_number": 18
+        },
+        "element_type_normalized": "column"
+    },
+    {
+        "id": "L2_13",
+        "entity_type": "Product",
+        "layer": "L2",
+        "category": "ConstructionMaterial",
+        "properties": {
+            "Mel": "Equivalent bending moment in limit state design",
+            "of a T": "beam in tension",
+            "pb": "Axial load corresponding to the a P Angle",
+            "let Percentage of tension reinforce": "es 3: Permissible stress in steel in",
+            "ST": "Spacing of stirrups reinforcement",
+            "source_document": "upload_L2_l2_1.pdf",
+            "page_number": 19
+        },
+        "element_type_normalized": "beam"
+    },
+    {
+        "id": "L2_14",
+        "entity_type": "Product",
+        "layer": "L2",
+        "category": "ConstructionMaterial",
+        "properties": {
+            "Newton kilogram o": 102,
+            "Newton metre kilogram metre o": 102,
+            "Kilonewton metre Tonne metre o": 102,
+            "source_document": "upload_L2_l2_1.pdf",
+            "page_number": 20
+        }
+    },
+    {
+        "id": "L2_15",
+        "entity_type": "Product",
+        "layer": "L2",
+        "category": "ConstructionMaterial",
+        "properties": {
+            "STRESS": "STRAIN RELATIONSHIPS",
+            "yield stress or O": 2,
+            "Mild steel (plain bars) IS": "432 (Part I)-1966* 1 26 z$fm;rni,or bars up to",
+            "Mild steel (hot": "rolled deform- IS : 1139-1966t r 24 kgf/mm* for bars over",
+            "ed bars) I": 20,
+            "Medium tensile steel (plain IS": "432 (Part I)-1966*> 36 lkfe;i2\u2019 bars up to",
+            "Medium tensile steel (hot": "IS : 1139-1966t 20 mm\u2019dia up to 40 mm",
+            "High yield strength steel (hot": "IS : 1139-1966t 42.5 kgf/mm2 for all sizes",
+            "High yield strength steel IS": "1786-1979$ 7 4 15 N/mm2 for all bar sizes",
+            "Hard": "drawn steel wire fabric IS : 1566-19674 and 49 kgf/mm*",
+            "IS": 432,
+            "Nom": "S1 units have been used in IS: 1786-19793; in other Indian Standards. SI units will be adopted",
+            "reinforcement": "Part I Mild steel and medium tensile steel bars (second revision).",
+            "concrete reinforcement": "Part II Hard drawn steel wire (second revision).",
+            "MATERIAL STRENGTHS AND STRESS": 3,
+            "source_document": "upload_L2_l2_1.pdf",
+            "page_number": 23
+        },
+        "element_type_normalized": "roof"
+    },
+    {
+        "id": "L2_16",
+        "entity_type": "Product",
+        "layer": "L2",
+        "category": "ConstructionMaterial",
+        "properties": {
+            "for hard": "drawn steel wire fabric) have been I a.002 0\u2019001",
+            "crete in the structure is assumed to be O": 67,
+            "With a value of l": 5,
+            "of l": "15 for ym (3.5.4.2.2 of the Code), the",
+            "The stress": "strain curve for design purposes is",
+            "stress": "strain relations1 .t p for steel in tension",
+            "For cold": "worked bars, the stress-strain strain curves for these two grades of cold-",
+            "source_document": "upload_L2_l2_1.pdf",
+            "page_number": 24
+        }
+    },
+    {
+        "id": "L2_17",
+        "entity_type": "Product",
+        "layer": "L2",
+        "category": "ConstructionMaterial",
+        "properties": {
+            "MATERIAL SrRENGTHS AND STRESS": "STRAINR ELATIONSHIPS",
+            "source_document": "upload_L2_l2_1.pdf",
+            "page_number": 25
+        }
+    },
+    {
+        "id": "L2_18",
+        "entity_type": "Product",
+        "layer": "L2",
+        "category": "ConstructionMaterial",
+        "properties": {
+            "COLD": "WORKED BARS",
+            "NOTE": "- Linear interpolation may be done for intermediate values.",
+            "source_document": "upload_L2_l2_1.pdf",
+            "page_number": 26
+        }
+    },
+    {
+        "id": "L2_19",
+        "entity_type": "Product",
+        "layer": "L2",
+        "category": "ConstructionMaterial",
+        "properties": {
+            "on the cross section is directly propor": "the strain diagram by considering similar",
+            "d The design stress": "strain relationship reinforcing steel are given in Table B.",
+            "the stress": "strain relationship given -in f,, N/mms 250 415 500",
+            "source_document": "upload_L2_l2_1.pdf",
+            "page_number": 29
+        }
+    },
+    {
+        "id": "L2_20",
+        "entity_type": "Product",
+        "layer": "L2",
+        "category": "ConstructionMaterial",
+        "properties": {
+            "at a distance or U": 416,
+            "force is equal to (d": 0.416,
+            "x(d": 0.416,
+            "Under": "reinforced section means a singly",
+            "source_document": "upload_L2_l2_1.pdf",
+            "page_number": 30
+        }
+    },
+    {
+        "id": "L2_21",
+        "entity_type": "Product",
+        "layer": "L2",
+        "category": "ConstructionMaterial",
+        "properties": {
+            "diameter does not exceed one": "eighth the thick-",
+            "fcr": "c 15 N/mm* h&l-HOD OF REPERRINGT O TABLESF OR SLABS",
+            "Mu/b": "g = 567 kN.m per metre width. :. J%lirn - 2.07 x lOa x z x (A)\u2019",
+            "source_document": "upload_L2_l2_1.pdf",
+            "page_number": 31
+        },
+        "element_type_normalized": "slab"
+    },
+    {
+        "id": "L2_22",
+        "entity_type": "Product",
+        "layer": "L2",
+        "category": "ConstructionMaterial",
+        "properties": {
+            "ment will be equal to O": 3,
+            "source_document": "upload_L2_l2_1.pdf",
+            "page_number": 32
+        }
+    },
+    {
+        "id": "L2_23",
+        "entity_type": "Product",
+        "layer": "L2",
+        "category": "ConstructionMaterial",
+        "properties": {
+            "be obtained by multiplying the value read": "2.07 x 10\u201d x loo x Ts- x -100-",
+            "also be written in the following manner": 1.117,
+            "source_document": "upload_L2_l2_1.pdf",
+            "page_number": 33
+        }
+    },
+    {
+        "id": "L2_24",
+        "entity_type": "Product",
+        "layer": "L2",
+        "category": "ConstructionMaterial",
+        "properties": {
+            "The moment of resistancoef a T": "beam can x(& l)$(l+$)",
+            "the limiting moment of resistance of T": "beams",
+            "x(br": "bw)h( d-$) if the ratio of span to effective depth of the",
+            "The equation given in E": "2.2 of the code is the depth are given:",
+            "source_document": "upload_L2_l2_1.pdf",
+            "page_number": 34
+        },
+        "element_type_normalized": "beam"
+    },
+    {
+        "id": "L2_25",
+        "entity_type": "Product",
+        "layer": "L2",
+        "category": "ConstructionMaterial",
+        "properties": {
+            "the value of (pt": "pt,lim) is cal-",
+            "Nom": "-The above method for flanged beams",
+            "source_document": "upload_L2_l2_1.pdf",
+            "page_number": 35
+        },
+        "element_type_normalized": "beam"
+    },
+    {
+        "id": "L2_26",
+        "entity_type": "Product",
+        "layer": "L2",
+        "category": "ConstructionMaterial",
+        "properties": {
+            "IZ O": "437 0\u2019263 O-227 O-590 o-510 0.490",
+            "NOTE": "Blanks indicate inadmissible reinforcement percentage (see Table E).",
+            "source_document": "upload_L2_l2_1.pdf",
+            "page_number": 67
+        }
+    },
+    {
+        "id": "L2_27",
+        "entity_type": "Product",
+        "layer": "L2",
+        "category": "ConstructionMaterial",
+        "properties": {
+            "E O": 707,
+            "E l": 159,
+            "Num": "Blanks lndk$tei nadmissiblere inforcemenptc mntagc (see Table J%",
+            "source_document": "upload_L2_l2_1.pdf",
+            "page_number": 68
+        }
+    },
+    {
+        "id": "L2_28",
+        "entity_type": "Product",
+        "layer": "L2",
+        "category": "ConstructionMaterial",
+        "properties": {
+            "g O": "211 Of27 O-106 1.515 l-455 ::::z O-727",
+            "NOTE": "Blanks indicate inadmissible reinforcement percentage (see Table E).",
+            "source_document": "upload_L2_l2_1.pdf",
+            "page_number": 69
+        }
+    },
+    {
+        "id": "L2_29",
+        "entity_type": "Product",
+        "layer": "L2",
+        "category": "ConstructionMaterial",
+        "properties": {
+            "NOTE": "Blanksi ndicatei nadmissiblree inforcemenpty ceniage( see TableE ).",
+            "source_document": "upload_L2_l2_1.pdf",
+            "page_number": 70
+        }
+    },
+    {
+        "id": "L2_30",
+        "entity_type": "Product",
+        "layer": "L2",
+        "category": "ConstructionMaterial",
+        "properties": {
+            "Required cross": "sectional area of column,",
+            "source_document": "upload_L2_l2_1.pdf",
+            "page_number": 119
+        },
+        "element_type_normalized": "column"
+    },
+    {
+        "id": "L2_31",
+        "entity_type": "Product",
+        "layer": "L2",
+        "category": "ConstructionMaterial",
+        "properties": {
+            "l J": 6,
+            "source_document": "upload_L2_l2_1.pdf",
+            "page_number": 120
+        }
+    },
+    {
+        "id": "L2_32",
+        "entity_type": "Product",
+        "layer": "L2",
+        "category": "ConstructionMaterial",
+        "properties": {
+            "The second term within parenthesis repre": 1,
+            "forcement are also calculated from the i": 1,
+            "of the section are calculated as follows": "section",
+            "Cl": "coefficient for the area of stress",
+            "Pi": "where A,i is the area of rein- n",
+            "source_document": "upload_L2_l2_1.pdf",
+            "page_number": 122
+        }
+    },
+    {
+        "id": "L2_33",
+        "entity_type": "Product",
+        "layer": "L2",
+        "category": "ConstructionMaterial",
+        "properties": {
+            "Pu": 87,
+            "source_document": "upload_L2_l2_1.pdf",
+            "page_number": 123
+        }
+    },
+    {
+        "id": "L2_34",
+        "entity_type": "Product",
+        "layer": "L2",
+        "category": "ConstructionMaterial",
+        "properties": {
+            "Lateral reinforcement": 5,
+            "of a compression member with hehcal re": "-",
+            "source_document": "upload_L2_l2_1.pdf",
+            "page_number": 124
+        }
+    },
+    {
+        "id": "L2_35",
+        "entity_type": "Product",
+        "layer": "L2",
+        "category": "ConstructionMaterial",
+        "properties": {
+            "about xx": 44,
+            "source_document": "upload_L2_l2_1.pdf",
+            "page_number": 125
+        }
+    },
+    {
+        "id": "L2_36",
+        "entity_type": "Product",
+        "layer": "L2",
+        "category": "ConstructionMaterial",
+        "properties": {
+            "Mu": "P, eu",
+            "DESIGN AIDS FOR RRINFORCED CONCRKI": "E",
+            "source_document": "upload_L2_l2_1.pdf",
+            "page_number": 126
+        }
+    },
+    {
+        "id": "L2_37",
+        "entity_type": "Product",
+        "layer": "L2",
+        "category": "ConstructionMaterial",
+        "properties": {
+            "Pb (about yy": 0.184,
+            "Puz": 2700,
+            "Calculation of Pb": "Moments due to minimum eccentricity:",
+            "MUX": 41,
+            "Pb (about xx": 2,
+            "source_document": "upload_L2_l2_1.pdf",
+            "page_number": 127
+        }
+    },
+    {
+        "id": "L2_38",
+        "entity_type": "Product",
+        "layer": "L2",
+        "category": "ConstructionMaterial",
+        "properties": {
+            "Plfck": ".g = 0.10 M- Ic -1 03.7 = 0.71",
+            "source_document": "upload_L2_l2_1.pdf",
+            "page_number": 128
+        }
+    },
+    {
+        "id": "L2_39",
+        "entity_type": "Product",
+        "layer": "L2",
+        "category": "ConstructionMaterial",
+        "properties": {
+            "multiplied by (since i": "coscc) where cc is",
+            "by the following equation": "moment. After determining these, some of",
+            "equal to Vu": "Q bd. The shear stress rv should",
+            "CON": "GRADE Ml5 M20 M25 M30 M35 M40 Tensile reinforcement 0.8",
+            "source_document": "upload_L2_l2_1.pdf",
+            "page_number": 195
+        }
+    },
+    {
+        "id": "L2_40",
+        "entity_type": "Product",
+        "layer": "L2",
+        "category": "ConstructionMaterial",
+        "properties": {
+            "BAR /i": 250,
+            "NOTE": "a is the angle between the bent-up bar and the axis of the member.",
+            "source_document": "upload_L2_l2_1.pdf",
+            "page_number": 199
+        }
+    },
+    {
+        "id": "L2_41",
+        "entity_type": "Product",
+        "layer": "L2",
+        "category": "ConstructionMaterial",
+        "properties": {
+            "NOTE": "The development lengths given above ara for a stress of @87/y in the bar.",
+            "Nora": "The development lengths given above are for a stress of 087fy in the bars.",
+            "source_document": "upload_L2_l2_1.pdf",
+            "page_number": 204
+        }
+    },
+    {
+        "id": "L2_42",
+        "entity_type": "Product",
+        "layer": "L2",
+        "category": "ConstructionMaterial",
+        "properties": {
+            "m E": "E-",
+            "as( f": 93.33,
+            "Moment of resistance of an under": "reinforced",
+            "source_document": "upload_L2_l2_1.pdf",
+            "page_number": 209
+        }
+    },
+    {
+        "id": "L2_43",
+        "entity_type": "Product",
+        "layer": "L2",
+        "category": "ConstructionMaterial",
+        "properties": {
+            "or (pt": "pt,bd olt short column reinforced with longitudinal",
+            "source_document": "upload_L2_l2_1.pdf",
+            "page_number": 210
+        },
+        "element_type_normalized": "column"
+    },
+    {
+        "id": "L2_44",
+        "entity_type": "Product",
+        "layer": "L2",
+        "category": "ConstructionMaterial",
+        "properties": {
+            "members": "- by elastic theory.",
+            "source_document": "upload_L2_l2_1.pdf",
+            "page_number": 211
+        }
+    },
+    {
+        "id": "L2_45",
+        "entity_type": "Product",
+        "layer": "L2",
+        "category": "ConstructionMaterial",
+        "properties": {
+            "ez O": 679,
+            "source_document": "upload_L2_l2_1.pdf",
+            "page_number": 215
+        }
+    },
+    {
+        "id": "L2_46",
+        "entity_type": "Product",
+        "layer": "L2",
+        "category": "ConstructionMaterial",
+        "properties": {
+            "iFg O": 89,
+            "source_document": "upload_L2_l2_1.pdf",
+            "page_number": 216
+        }
+    },
+    {
+        "id": "L2_47",
+        "entity_type": "Product",
+        "layer": "L2",
+        "category": "ConstructionMaterial",
+        "properties": {
+            "ALE l": 451,
+            "source_document": "upload_L2_l2_1.pdf",
+            "page_number": 218
+        }
+    },
+    {
+        "id": "L2_48",
+        "entity_type": "Product",
+        "layer": "L2",
+        "category": "ConstructionMaterial",
+        "properties": {
+            "E O": 48,
+            "source_document": "upload_L2_l2_1.pdf",
+            "page_number": 227
+        }
+    },
+    {
+        "id": "L2_49",
+        "entity_type": "Product",
+        "layer": "L2",
+        "category": "ConstructionMaterial",
+        "properties": {
+            "NOTE": "a is the an6 between the bent up bar and the axis of the member.",
+            "source_document": "upload_L2_l2_1.pdf",
+            "page_number": 228
+        }
+    },
+    {
+        "id": "L2_50",
+        "entity_type": "Product",
+        "layer": "L2",
+        "category": "ConstructionMaterial",
+        "properties": {
+            "DLAMEI": "ER, > \\",
+            "source_document": "upload_L2_l2_1.pdf",
+            "page_number": 229
+        }
+    },
+    {
+        "id": "L2_51",
+        "entity_type": "Product",
+        "layer": "L2",
+        "category": "ConstructionMaterial",
+        "properties": {
+            "and B": "4 of the Code. This is illustrated in",
+            "fcrP O": 7,
+            "Yt": 2,
+            "value of z for ganged beam is also d": 3,
+            "follows": 488,
+            "source_document": "upload_L2_l2_1.pdf",
+            "page_number": 233
+        },
+        "element_type_normalized": "beam"
+    },
+    {
+        "id": "L2_52",
+        "entity_type": "Product",
+        "layer": "L2",
+        "category": "ConstructionMaterial",
+        "properties": {
+            "pc (m": 0.418,
+            "Deflection due to shrinkage (see clause B": 3,
+            "fii": 7.12,
+            "source_document": "upload_L2_l2_1.pdf",
+            "page_number": 234
+        }
+    },
+    {
+        "id": "L2_53",
+        "entity_type": "Product",
+        "layer": "L2",
+        "category": "ConstructionMaterial",
+        "properties": {
+            "IY hi": "-",
+            "source_document": "upload_L2_l2_1.pdf",
+            "page_number": 236
+        }
+    },
+    {
+        "id": "L2_54",
+        "entity_type": "Product",
+        "layer": "L2",
+        "category": "ConstructionMaterial",
+        "properties": {
+            "iz O": 525,
+            "source_document": "upload_L2_l2_1.pdf",
+            "page_number": 241
+        }
+    },
+    {
+        "id": "L2_55",
+        "entity_type": "Product",
+        "layer": "L2",
+        "category": "ConstructionMaterial",
+        "properties": {
+            "E O": 144,
+            "Ez": 22,
+            "source_document": "upload_L2_l2_1.pdf",
+            "page_number": 242
+        }
+    },
+    {
+        "id": "L2_56",
+        "entity_type": "Product",
+        "layer": "L2",
+        "category": "ConstructionMaterial",
+        "properties": {
+            "zz O": 658,
+            "Ei O": 815,
+            "Ei l": 12,
+            "source_document": "upload_L2_l2_1.pdf",
+            "page_number": 244
+        }
+    },
+    {
+        "id": "L2_57",
+        "entity_type": "Product",
+        "layer": "L2",
+        "category": "ConstructionMaterial",
+        "properties": {
+            "EY O": 215,
+            "E O": 432,
+            "source_document": "upload_L2_l2_1.pdf",
+            "page_number": 245
+        }
+    },
+    {
+        "id": "L2_58",
+        "entity_type": "Product",
+        "layer": "L2",
+        "category": "ConstructionMaterial",
+        "properties": {
+            "OPBAW": "6 10 12 14 16 18 20 22 25 28 32 36",
+            "source_document": "upload_L2_l2_1.pdf",
+            "page_number": 249
+        }
+    },
+    {
+        "id": "L2_59",
+        "entity_type": "Product",
+        "layer": "L2",
+        "category": "ConstructionMaterial",
+        "properties": {
+            "Note": "- W is total distributed load",
+            "source_document": "upload_L2_l2_1.pdf",
+            "page_number": 252
+        }
     }
 ]

@@ -311,7 +311,7 @@
         <label for="newProjectInput" style="margin-top:10px;">Create New</label>
         <div style="display:flex;gap:6px;">
           <input type="text" id="newProjectInput" placeholder="project-name" />
-          <button class="btn btn-primary" id="createProjectBtn">+</button>
+          <button type="button" class="btn btn-primary" id="createProjectBtn">+</button>
         </div>
         <p style="font-size:11px;color:var(--text-muted);margin-top:6px;">
           Active: <strong id="activeProjectLabel" style="color:var(--accent)">none</strong>
@@ -333,7 +333,7 @@
         </select>
         <label style="margin-top:10px;">File</label>
         <input type="file" id="layerFile" />
-        <button class="btn btn-primary btn-full" id="uploadLayerBtn">⬆ Upload + Parse</button>
+        <button type="button" class="btn btn-primary btn-full" id="uploadLayerBtn">⬆ Upload + Parse</button>
         <div class="status-msg" id="uploadStatus"></div>
       </div>
     </div>
@@ -343,9 +343,9 @@
       <h3>Compliance Inference</h3>
       <div class="panel">
         <div class="btn-grid" style="grid-template-columns: 1fr;">
-          <button class="btn btn-secondary inference-btn" data-type="all">Run Compliance Inference</button>
+          <button type="button" class="btn btn-secondary inference-btn" data-type="all">Run Compliance Inference</button>
         </div>
-        <button class="btn btn-success btn-full" id="buildIndexBtn">🔨 Build Vector Store</button>
+        <button type="button" class="btn btn-success btn-full" id="buildIndexBtn">🔨 Build Vector Store</button>
         <div class="status-msg" id="inferenceStatus"></div>
       </div>
     </div>
@@ -354,8 +354,8 @@
     <div>
       <h3>Manage</h3>
       <div class="panel" style="display:flex;flex-direction:column;gap:6px;">
-        <button class="btn btn-warn btn-full" id="clearHistoryBtn">🗑 Clear Chat History</button>
-        <button class="btn btn-danger btn-full" id="clearProjectBtn">⚠ Delete Project</button>
+        <button type="button" class="btn btn-warn btn-full" id="clearHistoryBtn">🗑 Clear Chat History</button>
+        <button type="button" class="btn btn-danger btn-full" id="clearProjectBtn">⚠ Delete Project</button>
       </div>
     </div>
 
@@ -388,7 +388,7 @@
     <div class="input-bar">
       <input type="text" id="questionInput"
         placeholder="Ask about compliance, properties, regulations..." />
-      <button id="sendBtn" title="Send (Enter)">➤</button>
+      <button type="button" id="sendBtn" title="Send (Enter)">➤</button>
     </div>
   </div>
 
